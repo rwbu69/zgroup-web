@@ -1,6 +1,7 @@
 # Source design & raw asset folders (served from public/ instead)
 creato_display/
 design/
+placeholder.png 
 
 # Dependencies
 node_modules/
